@@ -14,7 +14,6 @@ SITE = "https://www.baselineco.co.za"  # final domain, no trailing slash
 PHONE_E164 = "+27662283113"
 WHATSAPP_NUMBER = "27662283113"
 EMAIL = "hello@thebaseline.co.za"
-FOUNDER = "Unathi Mpila"
 # Optional: fill these once known, they strengthen local search results.
 CITY = "Johannesburg"
 PROVINCE = "Gauteng"
@@ -27,7 +26,7 @@ TODAY = datetime.date.today()
 
 def wa(service="a private residence walkthrough"):
     msg = (
-        f"Hello Unathi, I’m interested in {service} with The Baseline. "
+        f"Hello The Baseline, I’m interested in {service}. "
         "Could we discuss my space and arrange a tailored quote?"
     )
     return f"https://wa.me/{WHATSAPP_NUMBER}?text={quote(msg, safe='')}"
@@ -111,7 +110,7 @@ SERVICES = [
 ]
 
 STEPS = [
-    ("A personal conversation", "Message Unathi on WhatsApp with your location, the service you have in mind, and your preferred timing. No forms or packages to navigate—just a conversation about your home."),
+    ("A personal conversation", "Message us on WhatsApp with your location, the service you have in mind, and your preferred timing. No forms or packages to navigate—just a conversation about your home."),
     ("Your walkthrough & tailored quote", "A brief, discreet walkthrough helps us assess your space, finishes and preferences. You receive a personal quote and a clear scope of work before making any commitment."),
     ("Quiet, precise execution", "A small, dedicated team works methodically and without unnecessary disruption, respecting your privacy and every object in your home."),
     ("The return to baseline", "A final, thoughtful review brings every detail into alignment. Your home is left settled, restored, and ready to be lived in."),
@@ -213,7 +212,6 @@ def jsonld():
         "email": EMAIL,
         "address": address,
         "areaServed": AREA_SERVED,
-        "founder": {"@type": "Person", "name": FOUNDER, "jobTitle": "Founder"},
         "slogan": "Restore. Realign. Return.",
         "knowsAbout": [
             "Luxury home cleaning",

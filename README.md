@@ -19,7 +19,7 @@ After editing, run `python3 build.py`.
 ## SEO included
 - Johannesburg-focused `<title>` ("Luxury Home Cleaning in Johannesburg"), meta description, canonical URL, `en-ZA` language
 - Open Graph + Twitter cards with a 1200×630 share image
-- Structured data (JSON-LD): WebSite, WebPage, LocalBusiness (Johannesburg, Gauteng) with founder, contact point and the three services
+- Structured data (JSON-LD): WebSite, WebPage, LocalBusiness (Johannesburg, Gauteng) with contact point and the three services
 - `sitemap.xml` (with image), `robots.txt`, semantic headings (one H1, H2 per section, H3 per item)
 - All content is in the HTML (crawlable without JavaScript), including the service detail dialogs
 - Lighthouse (local): Performance 99 mobile / 100 desktop, SEO 100, Best practices 96–100, Accessibility 96
