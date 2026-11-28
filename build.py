@@ -15,7 +15,7 @@ PHONE_E164 = "+27662283113"  # call number
 PHONE_DISPLAY = "+27 66 228 3113"
 WHATSAPP_NUMBER = "27792956814"  # business WhatsApp, +27 79 295 6814
 INSTAGRAM = "https://www.instagram.com/thebaselineco.za"
-EMAIL = "hello@thebaseline.co.za"
+EMAIL = "hello@baselineco.co.za"  # forwards privately to the owner's inbox; never publish the personal address
 # Optional: fill these once known, they strengthen local search results.
 CITY = "Johannesburg"
 PROVINCE = "Gauteng"
@@ -301,6 +301,7 @@ def main():
         "{{ARROW}}": arrow(),
         "{{DATUM_SMALL}}": datum(True),
         "{{DATUM}}": datum(),
+        "{{EMAIL}}": EMAIL,
         "{{SITE}}": SITE,
         "{{YEAR}}": str(TODAY.year),
         "{{VERSION}}": version,
