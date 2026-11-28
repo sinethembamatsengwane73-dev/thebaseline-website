@@ -11,13 +11,15 @@ from urllib.parse import quote
 
 # ---- Site settings -------------------------------------------------------
 SITE = "https://www.baselineco.co.za"  # final domain, no trailing slash
-PHONE_E164 = "+27662283113"
-WHATSAPP_NUMBER = "27662283113"
+PHONE_E164 = "+27662283113"  # call number
+PHONE_DISPLAY = "+27 66 228 3113"
+WHATSAPP_NUMBER = "27792956814"  # business WhatsApp, +27 79 295 6814
+INSTAGRAM = "https://www.instagram.com/thebaselineco.za"
 EMAIL = "hello@thebaseline.co.za"
 # Optional: fill these once known, they strengthen local search results.
 CITY = "Johannesburg"
 PROVINCE = "Gauteng"
-SOCIAL_PROFILES = []  # e.g. ["https://www.instagram.com/thebaseline"]
+SOCIAL_PROFILES = [INSTAGRAM]
 # --------------------------------------------------------------------------
 
 ROOT = pathlib.Path(__file__).parent
@@ -292,6 +294,9 @@ def main():
         "{{WA_TRADE}}": wa("a trade & atelier partnership"),
         "{{WA_ICON}}": WA_ICON,
         "{{WA}}": wa(),
+        "{{INSTAGRAM}}": INSTAGRAM,
+        "{{TEL}}": PHONE_E164,
+        "{{TEL_DISPLAY}}": PHONE_DISPLAY,
         "{{ARROW_D}}": arrow(True),
         "{{ARROW}}": arrow(),
         "{{DATUM_SMALL}}": datum(True),
